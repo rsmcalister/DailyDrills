@@ -1,6 +1,6 @@
+@testable import DailyDrills
 import Foundation
 import Testing
-@testable import DailyDrills
 
 struct CurriculumTests {
     @Test func curriculumDecodes() throws {

@@ -76,6 +76,10 @@
       "id": "D24B5AEC30B49DE10008EE2E",
       "product": "Products/DailyDrillsTests.xctest",
       "product-type": "bundle.unit-test",
+      "test-host-target": "DailyDrills",
+      "dependencies": [
+        "DailyDrills",
+      ],
       "build-phases": [
         "compile-sources",
         "frameworks",
@@ -101,7 +105,7 @@
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
         "SWIFT_VERSION": "6.0",
         "TARGETED_DEVICE_FAMILY": "1,2",
-        "TEST_HOST": "$(BUILT_PRODUCTS_DIR)/DailyDrills.app/DailyDrills",
+        "TEST_HOST": "$(BUILT_PRODUCTS_DIR)/DailyDrills.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DailyDrills",
         "XROS_DEPLOYMENT_TARGET": "27.2",
       },
     },
